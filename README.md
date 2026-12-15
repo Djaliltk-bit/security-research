@@ -30,4 +30,4 @@ executable proof for every claim and a written list of what was **refuted**.
 No finding is ever published without written approval. No guarantee of exhaustiveness — nobody
 honest can give one.
 
-Contact: *(à compléter — ton pseudo et ton moyen de contact)*
+Contact: github.com/<Djaliltk-bit>
